@@ -75,3 +75,7 @@ en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_
 jupyter==1.1.1
 nbconvert==7.17.2
 nbformat==5.11.1
+
+# --- Part 3: word2vec ---
+gensim==4.4.0
+scipy==1.18.1

@@ -3,6 +3,7 @@ from array import array
 from collections import Counter, defaultdict
 
 import numpy as np
+import pandas as pd
 
 from myapp.search.preprocessing import build_terms
 
@@ -162,4 +163,171 @@ def search_in_corpus(query, index, tf, idf, top_k=None):
     doc_scores = rank_documents(query_terms, docs, index, idf, tf)
     if top_k is not None:
         doc_scores = doc_scores[:top_k]
+    return doc_scores
+
+
+## ===============================================================
+## Part 3: TF-IDF + cosine similarity, BM25 and our own score
+## ===============================================================
+
+def compute_doc_norms(index, tf, idf):
+    """
+    Compute the norm of the tf-idf vector of every document (needed for the cosine similarity)
+
+    Argument:
+    index, tf, idf -- output of create_index_tfidf
+
+    Returns:
+    doc_norms -- dictionary: pid -> norm of the tf-idf vector of the document
+    """
+    squared_sums = defaultdict(float)
+    for term in index:
+        for doc_index, (doc, postings) in enumerate(index[term]):
+            weight = tf[term][doc_index] * idf[term]  # tf-idf of the term in this document
+            squared_sums[doc] += weight ** 2
+
+    doc_norms = {}
+    for doc, squared_sum in squared_sums.items():
+        doc_norms[doc] = math.sqrt(squared_sum)
+    return doc_norms
+
+
+def rank_tfidf_cosine(query_terms, docs, index, tf, idf, doc_norms):
+    """
+    Rank the documents with the cosine similarity between the tf-idf vectors of the query and the document.
+    Same as rank_documents (Part 2), but the dot product is divided by the norms of both vectors,
+    so all the terms of the document count, not only the query terms.
+
+    Argument:
+    query_terms -- list of query terms
+    docs -- set of documents (pids) to rank, matching the query
+    index, tf, idf -- output of create_index_tfidf
+    doc_norms -- output of compute_doc_norms
+
+    Returns:
+    doc_scores -- list of [score, pid], sorted from the highest score to the lowest
+    """
+    query_terms_count = Counter(query_terms)
+    unique_terms = list(query_terms_count.keys())
+
+    # tf-idf vector of the query
+    query_vector = []
+    for term in unique_terms:
+        query_vector.append(query_terms_count[term] * idf[term])
+    query_norm = np.linalg.norm(query_vector)
+
+    # tf-idf values of the query terms in each matching document
+    doc_vectors = defaultdict(lambda: [0] * len(unique_terms))
+    for term_index, term in enumerate(unique_terms):
+        if term not in index:
+            continue
+        for doc_index, (doc, postings) in enumerate(index[term]):
+            if doc in docs:
+                doc_vectors[doc][term_index] = tf[term][doc_index] * idf[term]
+
+    # cosine = dot product / (norm of the query * norm of the document)
+    doc_scores = []
+    for doc, cur_doc_vector in doc_vectors.items():
+        cosine = np.dot(cur_doc_vector, query_vector) / (query_norm * doc_norms[doc])
+        doc_scores.append([cosine, doc])
+    doc_scores.sort(reverse=True)
+    return doc_scores
+
+
+def rank_bm25(query_terms, docs, index, df, doc_lengths, k1=1.2, b=0.75):
+    """
+    Rank the documents with BM25
+
+    score(d) = sum over the query terms of  idf(t) * f(t,d) * (k1 + 1) / (f(t,d) + k1 * (1 - b + b * |d| / avgdl))
+    with idf(t) = ln(1 + (N - df(t) + 0.5) / (df(t) + 0.5))
+
+    Argument:
+    query_terms -- list of query terms
+    docs -- set of documents (pids) to rank, matching the query
+    index -- inverted index (we use the positions to get the raw term frequency f(t,d))
+    df -- document frequencies
+    doc_lengths -- dictionary: pid -> number of terms of the document |d|
+    k1 -- how fast the score saturates when a term is repeated
+    b -- how much we normalize by the document length (0 = not at all, 1 = fully)
+
+    Returns:
+    doc_scores -- list of [score, pid], sorted from the highest score to the lowest
+    """
+    num_documents = len(doc_lengths)
+    avgdl = sum(doc_lengths.values()) / num_documents  # average document length
+
+    scores = defaultdict(float)
+    for term in set(query_terms):  # each query term counts once
+        if term not in index:
+            continue
+        idf_bm25 = math.log(1 + (num_documents - df[term] + 0.5) / (df[term] + 0.5))
+
+        for doc, postings in index[term]:
+            if doc in docs:
+                freq = len(postings)  # raw frequency of the term in the document
+                length_norm = 1 - b + b * doc_lengths[doc] / avgdl
+                scores[doc] += idf_bm25 * freq * (k1 + 1) / (freq + k1 * length_norm)
+
+    doc_scores = [[score, doc] for doc, score in scores.items()]
+    doc_scores.sort(reverse=True)
+    return doc_scores
+
+
+def rank_our_score(query_terms, docs, index, df, doc_lengths, corpus):
+    """
+    Our own score. It combines 4 things (each one between 0 and 1):
+      text     = BM25 score divided by the best BM25 score of the results
+      title    = fraction of the query terms that appear in the title
+      rating   = (average_rating - 1) / 4   (missing rating -> average rating of the corpus)
+      discount = discount / 100             (missing discount -> 0)
+    score = 0.5 * text + 0.3 * title + 0.15 * rating + 0.05 * discount
+    and the score is divided by 2 if the product is out of stock.
+
+    Argument:
+    query_terms -- list of query terms
+    docs -- set of documents (pids) to rank, matching the query
+    index, df, doc_lengths -- same as rank_bm25
+    corpus -- DataFrame with the processed documents (indexed by pid)
+
+    Returns:
+    doc_scores -- list of [score, pid], sorted from the highest score to the lowest
+    """
+    bm25_scores = rank_bm25(query_terms, docs, index, df, doc_lengths)
+    if len(bm25_scores) == 0:
+        return []
+    best_bm25 = bm25_scores[0][0]  # the list is sorted, so the first one is the best
+
+    unique_terms = set(query_terms)
+    mean_rating = corpus["average_rating"].mean()
+
+    doc_scores = []
+    for bm25, doc in bm25_scores:
+        product = corpus.loc[doc]
+
+        text = bm25 / best_bm25
+
+        # how many query terms are in the title
+        title_terms = set(product["title_terms"])
+        in_title = 0
+        for term in unique_terms:
+            if term in title_terms:
+                in_title += 1
+        title = in_title / len(unique_terms)
+
+        rating = product["average_rating"]
+        if pd.isna(rating):
+            rating = mean_rating
+        rating = (rating - 1) / 4
+
+        discount = product["discount"]
+        if pd.isna(discount):
+            discount = 0
+        discount = discount / 100
+
+        score = 0.5 * text + 0.3 * title + 0.15 * rating + 0.05 * discount
+        if product["out_of_stock"]:
+            score = score / 2  # the user cannot buy it, so we push it down
+        doc_scores.append([score, doc])
+
+    doc_scores.sort(reverse=True)
     return doc_scores

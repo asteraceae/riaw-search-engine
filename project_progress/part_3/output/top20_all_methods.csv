@@ -1,0 +1,401 @@
+query_id,query,method,rank,pid,title,score
+Q1,men cotton casual shirt,TF-IDF,1,SHTFMHXVET3RR3Y8,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.6677
+Q1,men cotton casual shirt,TF-IDF,2,SHTFMHXVUBSXXGXK,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.6674
+Q1,men cotton casual shirt,TF-IDF,3,SHTFMHXVPFGYHW8Y,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.6651
+Q1,men cotton casual shirt,TF-IDF,4,SHTFMHXVQJMFQ2MM,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.6635
+Q1,men cotton casual shirt,TF-IDF,5,SHTFMHXVGH9FXUKD,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.6632
+Q1,men cotton casual shirt,TF-IDF,6,SHTFEBYPPJQ5SN48,Men Slim Fit Checkered Casual Shirt,0.5811
+Q1,men cotton casual shirt,TF-IDF,7,SHTFEBYPME8WWM34,Men Slim Fit Printed Spread Collar Casual Shirt,0.565
+Q1,men cotton casual shirt,TF-IDF,8,SHTF4EHGZUJHPB7C,Women Slim Fit Solid Casual Shirt,0.5391
+Q1,men cotton casual shirt,TF-IDF,9,SHTF4EHG2KU74RX5,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5296
+Q1,men cotton casual shirt,TF-IDF,10,SHTF4EHGU2ZMCY3J,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5293
+Q1,men cotton casual shirt,TF-IDF,11,SHTF4EHGCKNVVYUB,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5287
+Q1,men cotton casual shirt,TF-IDF,12,SHTF4EHGHJCGXDKS,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5284
+Q1,men cotton casual shirt,TF-IDF,13,SHTF4EHG2PHCGQ5N,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5276
+Q1,men cotton casual shirt,TF-IDF,14,SHTF4EHGT7Y87GS4,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5274
+Q1,men cotton casual shirt,TF-IDF,15,SHTF4EHGZM3YK4R5,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5273
+Q1,men cotton casual shirt,TF-IDF,16,SHTFEBYPVFWSSEEA,Men Slim Fit Color Block Spread Collar Casual Shirt,0.5262
+Q1,men cotton casual shirt,TF-IDF,17,SHTFP3TTJREVUQTG,Men Slim Fit Solid Spread Collar Casual Shirt,0.5246
+Q1,men cotton casual shirt,TF-IDF,18,SHTFACSAYCSXZKDA,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5241
+Q1,men cotton casual shirt,TF-IDF,19,SHTFACSAS6WTFZ5G,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.524
+Q1,men cotton casual shirt,TF-IDF,20,SHTFACSAUKWYMJYP,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.5238
+Q1,men cotton casual shirt,BM25,1,SHTFXYHAZE3ZWDGZ,Men Slim Fit Solid Button Down Collar Casual Shirt,6.4329
+Q1,men cotton casual shirt,BM25,2,SHTFMHXVUBSXXGXK,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),6.3973
+Q1,men cotton casual shirt,BM25,3,SHTFMHXVQJMFQ2MM,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),6.3973
+Q1,men cotton casual shirt,BM25,4,SHTFMHXVPFGYHW8Y,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),6.3973
+Q1,men cotton casual shirt,BM25,5,SHTFMHXVGH9FXUKD,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),6.3973
+Q1,men cotton casual shirt,BM25,6,SHTFMHXVET3RR3Y8,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),6.3973
+Q1,men cotton casual shirt,BM25,7,SHTFCQB3XRNSFCZD,Men Slim Fit Checkered Spread Collar Casual Shirt,6.3374
+Q1,men cotton casual shirt,BM25,8,SHTFCQB3VPGKCJCG,Men Slim Fit Checkered Spread Collar Casual Shirt,6.3374
+Q1,men cotton casual shirt,BM25,9,SHTFCQB39KUFUHEN,Men Slim Fit Checkered Spread Collar Casual Shirt,6.3374
+Q1,men cotton casual shirt,BM25,10,SHTFEBYPPJQ5SN48,Men Slim Fit Checkered Casual Shirt,6.3239
+Q1,men cotton casual shirt,BM25,11,SHTFACSAYCSXZKDA,Men Slim Fit Solid Mandarin Collar Casual Shirt,6.3011
+Q1,men cotton casual shirt,BM25,12,SHTFACSAUKWYMJYP,Men Slim Fit Solid Mandarin Collar Casual Shirt,6.3011
+Q1,men cotton casual shirt,BM25,13,SHTFACSAS6WTFZ5G,Men Slim Fit Solid Mandarin Collar Casual Shirt,6.3011
+Q1,men cotton casual shirt,BM25,14,SHTFACSABCZFFTVE,Men Slim Fit Solid Mandarin Collar Casual Shirt,6.289
+Q1,men cotton casual shirt,BM25,15,SHTFZQJFTJ6YCH2P,Men Slim Fit Printed Casual Shirt,6.2381
+Q1,men cotton casual shirt,BM25,16,SHTFZQJFRZYXXFPT,Men Slim Fit Printed Casual Shirt,6.2381
+Q1,men cotton casual shirt,BM25,17,SHTFZQJFGZYKGSNZ,Men Slim Fit Printed Casual Shirt,6.2381
+Q1,men cotton casual shirt,BM25,18,SHTFEBYPME8WWM34,Men Slim Fit Printed Spread Collar Casual Shirt,6.2193
+Q1,men cotton casual shirt,BM25,19,SHTFP3TTJREVUQTG,Men Slim Fit Solid Spread Collar Casual Shirt,6.2027
+Q1,men cotton casual shirt,BM25,20,SHTF4EHGZM3YK4R5,Men Slim Fit Solid Mandarin Collar Casual Shirt,6.1897
+Q1,men cotton casual shirt,Our score,1,SHTFAHDSVSMFBYZG,Men Slim Fit Solid Casual Shirt,0.8742
+Q1,men cotton casual shirt,Our score,2,SHTFACSAYCSXZKDA,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.862
+Q1,men cotton casual shirt,Our score,3,SHTFACSAUKWYMJYP,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8615
+Q1,men cotton casual shirt,Our score,4,SHTFACSAS6WTFZ5G,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8615
+Q1,men cotton casual shirt,Our score,5,SHTFACSABCZFFTVE,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8611
+Q1,men cotton casual shirt,Our score,6,SHTFEBYPPJQ5SN48,Men Slim Fit Checkered Casual Shirt,0.859
+Q1,men cotton casual shirt,Our score,7,SHTF7Y28GFEAWW47,Men Slim Fit Solid Spread Collar Casual Shirt,0.8532
+Q1,men cotton casual shirt,Our score,8,SHTFS2GNP3Z3CCHH,Men Slim Fit Striped Casual Shirt,0.8526
+Q1,men cotton casual shirt,Our score,9,SHTFP3TTJREVUQTG,Men Slim Fit Solid Spread Collar Casual Shirt,0.8506
+Q1,men cotton casual shirt,Our score,10,SHTFXYHAZE3ZWDGZ,Men Slim Fit Solid Button Down Collar Casual Shirt,0.8492
+Q1,men cotton casual shirt,Our score,11,SHTFS2GMG9CKSMJJ,Men Slim Fit Solid Slim Collar Casual Shirt,0.8486
+Q1,men cotton casual shirt,Our score,12,SHTFZZKCNNZUCTFE,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8476
+Q1,men cotton casual shirt,Our score,13,SHTF4EHGZM3YK4R5,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8458
+Q1,men cotton casual shirt,Our score,14,SHTF4EHGU2ZMCY3J,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8458
+Q1,men cotton casual shirt,Our score,15,SHTF4EHGT7Y87GS4,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8458
+Q1,men cotton casual shirt,Our score,16,SHTF4EHGCKNVVYUB,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8458
+Q1,men cotton casual shirt,Our score,17,SHTF4EHG2KU74RX5,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8458
+Q1,men cotton casual shirt,Our score,18,SHTF4EHGHJCGXDKS,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8448
+Q1,men cotton casual shirt,Our score,19,SHTF4EHG2PHCGQ5N,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8448
+Q1,men cotton casual shirt,Our score,20,SHTFMHXVET3RR3Y8,Men Regular Fit Solid Button Down Collar Casual Shirt  (Pack of 2),0.8442
+Q1,men cotton casual shirt,word2vec,1,SHTFEBYPPJQ5SN48,Men Slim Fit Checkered Casual Shirt,0.8943
+Q1,men cotton casual shirt,word2vec,2,SHTFZQJFGZYKGSNZ,Men Slim Fit Printed Casual Shirt,0.8828
+Q1,men cotton casual shirt,word2vec,3,SHTFZQJFTJ6YCH2P,Men Slim Fit Printed Casual Shirt,0.8824
+Q1,men cotton casual shirt,word2vec,4,SHTFZQJFRZYXXFPT,Men Slim Fit Printed Casual Shirt,0.8822
+Q1,men cotton casual shirt,word2vec,5,SHTEYZUVGZDZR3K6,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.882
+Q1,men cotton casual shirt,word2vec,6,SHTFWBZDXX9VCY39,Men Slim Fit Solid Casual Shirt,0.88
+Q1,men cotton casual shirt,word2vec,7,SHTF4EHGZUJHPB7C,Women Slim Fit Solid Casual Shirt,0.879
+Q1,men cotton casual shirt,word2vec,8,SHTEYZRXFQWFQDGH,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8766
+Q1,men cotton casual shirt,word2vec,9,SHTFCQB39KUFUHEN,Men Slim Fit Checkered Spread Collar Casual Shirt,0.8765
+Q1,men cotton casual shirt,word2vec,10,SHTFACSAS6WTFZ5G,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.876
+Q1,men cotton casual shirt,word2vec,11,SHTFACSAUKWYMJYP,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8759
+Q1,men cotton casual shirt,word2vec,12,SHTFACSAVUYVYDZX,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8758
+Q1,men cotton casual shirt,word2vec,13,SHTFACSAYGXXZY3R,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8757
+Q1,men cotton casual shirt,word2vec,14,SHTFACSABCZFFTVE,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8757
+Q1,men cotton casual shirt,word2vec,15,SHTFACSASKATTSTH,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8756
+Q1,men cotton casual shirt,word2vec,16,SHTFACSAYCSXZKDA,Men Slim Fit Solid Mandarin Collar Casual Shirt,0.8756
+Q1,men cotton casual shirt,word2vec,17,SHTFACSAQFB6TPYF,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8756
+Q1,men cotton casual shirt,word2vec,18,SHTFACSAFFNPK4R5,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8754
+Q1,men cotton casual shirt,word2vec,19,SHTFACSAYNHFFRYF,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8753
+Q1,men cotton casual shirt,word2vec,20,SHTFACSAZR3TNKKE,Women Slim Fit Solid Mandarin Collar Casual Shirt,0.8752
+Q2,women black round neck tshirt,TF-IDF,1,TSHFUF2YM9KZWHR8,Solid Women Round Neck Black T-Shirt,0.6573
+Q2,women black round neck tshirt,TF-IDF,2,TSHFQ2HJJNZNDHFN,Printed Women Round Neck Black T-Shirt,0.6498
+Q2,women black round neck tshirt,TF-IDF,3,TSHFNYTT4WNPPPVQ,Solid Women Round Neck Black T-Shirt,0.6462
+Q2,women black round neck tshirt,TF-IDF,4,TSHFYQGP4TBTF4W3,Printed Women Round Neck Black T-Shirt,0.6252
+Q2,women black round neck tshirt,TF-IDF,5,TSHFWDYSG75JG587,Printed Women Round Neck Black T-Shirt,0.6079
+Q2,women black round neck tshirt,TF-IDF,6,TSHFZZ4YSYAUJ3Q9,Solid Women Round Neck Black T-Shirt,0.5979
+Q2,women black round neck tshirt,TF-IDF,7,TSHFZ8ZJKJVF5UJH,Printed Women Round Neck Black T-Shirt,0.5934
+Q2,women black round neck tshirt,TF-IDF,8,TSHFSK3SQGHJA5SJ,Printed Women Round Neck Black T-Shirt,0.5832
+Q2,women black round neck tshirt,TF-IDF,9,TSHFWF57CTFWRGFZ,Solid Women Round Neck Black T-Shirt,0.5747
+Q2,women black round neck tshirt,TF-IDF,10,TSHFYGK4CG6FZHBR,Printed Women Round Neck Black T-Shirt,0.5733
+Q2,women black round neck tshirt,TF-IDF,11,TSHFYGK3MJRAXFZZ,Printed Women Round Neck Black T-Shirt,0.5733
+Q2,women black round neck tshirt,TF-IDF,12,TSHFU6834WYNR2FE,Printed Women Round Neck Black T-Shirt,0.5733
+Q2,women black round neck tshirt,TF-IDF,13,TSHFZYSEUFQ2DUYJ,Printed Women Round Neck Black T-Shirt,0.5617
+Q2,women black round neck tshirt,TF-IDF,14,TSHFQ3D3CRP4Z8EN,Printed Women Round Neck Black T-Shirt,0.5539
+Q2,women black round neck tshirt,TF-IDF,15,TSHFYUQYXW4BY9GR,"Striped Women Round Neck Black, White T-Shirt",0.5493
+Q2,women black round neck tshirt,TF-IDF,16,TSHFMAHEHQYSRYZQ,Printed Women Round Neck Black T-Shirt,0.5458
+Q2,women black round neck tshirt,TF-IDF,17,TSHFDHGJQNM39YYN,Color Block Women Round Neck Black T-Shirt,0.5418
+Q2,women black round neck tshirt,TF-IDF,18,TSHFN6QAX5YUNWWC,Solid Women Round Neck Black T-Shirt,0.5328
+Q2,women black round neck tshirt,TF-IDF,19,TSHFYYXDDGGGGKKZ,Printed Women Round Neck Black T-Shirt,0.5245
+Q2,women black round neck tshirt,TF-IDF,20,TSHFYFZRJHBV79DP,Printed Women Round Neck Black T-Shirt,0.5245
+Q2,women black round neck tshirt,BM25,1,TSHFWF57CTFWRGFZ,Solid Women Round Neck Black T-Shirt,8.1374
+Q2,women black round neck tshirt,BM25,2,TSHFYUQYXW4BY9GR,"Striped Women Round Neck Black, White T-Shirt",7.9643
+Q2,women black round neck tshirt,BM25,3,TSHFDHGJQNM39YYN,Color Block Women Round Neck Black T-Shirt,7.919
+Q2,women black round neck tshirt,BM25,4,TSHFACGSNFZPDDCW,Printed Women Round Neck Black T-Shirt,7.919
+Q2,women black round neck tshirt,BM25,5,TSHFZWJMK4HG7R4X,Printed Women Round Neck Black T-Shirt,7.8902
+Q2,women black round neck tshirt,BM25,6,TSHFDHGSHKWYERQG,Color Block Women Round Neck Black T-Shirt,7.8874
+Q2,women black round neck tshirt,BM25,7,TSHFE4JPFMV3HK2N,Solid Women Round Neck Black T-Shirt,7.8548
+Q2,women black round neck tshirt,BM25,8,TSHFHBQXJE8FFKVH,Self Design Women Round Neck Black T-Shirt,7.8506
+Q2,women black round neck tshirt,BM25,9,TSHFZYYZM8UVY8C3,Self Design Women Round Neck Black T-Shirt,7.8339
+Q2,women black round neck tshirt,BM25,10,TSHFWTTXZDHFAEYZ,Printed Women Round Neck Black T-Shirt,7.83
+Q2,women black round neck tshirt,BM25,11,TSHFHCNYGUTFT4HA,"Color Block Women Round Neck White, Black T-Shirt",7.8114
+Q2,women black round neck tshirt,BM25,12,TSHFHBQNQZMJEUJE,Color Block Women Round Neck Black T-Shirt,7.8114
+Q2,women black round neck tshirt,BM25,13,TSHFUQ2TNYB7T8GE,Printed Women Round Neck Black T-Shirt,7.8099
+Q2,women black round neck tshirt,BM25,14,TSHFQ2HJJNZNDHFN,Printed Women Round Neck Black T-Shirt,7.8099
+Q2,women black round neck tshirt,BM25,15,TSHFYRNY5NS8EYWW,Printed Women Round Neck Black T-Shirt,7.7859
+Q2,women black round neck tshirt,BM25,16,TSHFKGPVJTVJQU3W,Solid Women Round Neck Black T-Shirt,7.7726
+Q2,women black round neck tshirt,BM25,17,TSHFYYXDDGGGGKKZ,Printed Women Round Neck Black T-Shirt,7.7681
+Q2,women black round neck tshirt,BM25,18,TSHFYFZRJHBV79DP,Printed Women Round Neck Black T-Shirt,7.7681
+Q2,women black round neck tshirt,BM25,19,TSHF2DZ6JXVR64CP,Solid Women Round Neck Black T-Shirt,7.7658
+Q2,women black round neck tshirt,BM25,20,TSHFNQ2SHTKVQDSN,Printed Women Round Neck Black T-Shirt,7.7613
+Q2,women black round neck tshirt,Our score,1,TSHFZYSPWDXQMGEP,Printed Women Round Neck Black T-Shirt,0.9519
+Q2,women black round neck tshirt,Our score,2,TSHFYQJEGXWBMTYC,Printed Women Round Neck Black T-Shirt,0.9406
+Q2,women black round neck tshirt,Our score,3,TSHFW34TRTUXVKHD,Printed Women Round Neck Black T-Shirt,0.9316
+Q2,women black round neck tshirt,Our score,4,TSHFHBQXJE8FFKVH,Self Design Women Round Neck Black T-Shirt,0.9316
+Q2,women black round neck tshirt,Our score,5,TSHFNSFPGGZZVKTP,Graphic Print Women Round Neck Black T-Shirt,0.9302
+Q2,women black round neck tshirt,Our score,6,TSHFW6H94DBNXUN2,Printed Women Round Neck Black T-Shirt,0.9298
+Q2,women black round neck tshirt,Our score,7,TSHFK4UZBKMNYVQZ,Color Block Women Round Neck Black T-Shirt,0.9293
+Q2,women black round neck tshirt,Our score,8,TSHFHCNYGUTFT4HA,"Color Block Women Round Neck White, Black T-Shirt",0.9292
+Q2,women black round neck tshirt,Our score,9,TSHFU6834WYNR2FE,Printed Women Round Neck Black T-Shirt,0.9281
+Q2,women black round neck tshirt,Our score,10,TSHFWGWGANGFDEGK,Solid Women Round Neck Black T-Shirt,0.9271
+Q2,women black round neck tshirt,Our score,11,TSHF2DZ6JXVR64CP,Solid Women Round Neck Black T-Shirt,0.9264
+Q2,women black round neck tshirt,Our score,12,TSHFMAHEHQYSRYZQ,Printed Women Round Neck Black T-Shirt,0.9244
+Q2,women black round neck tshirt,Our score,13,TSHFV92ZPAGJTAHH,"Printed Women Round Neck Yellow, White, Black T-Shirt  (Pack of 3)",0.9239
+Q2,women black round neck tshirt,Our score,14,TSHFYYXDDGGGGKKZ,Printed Women Round Neck Black T-Shirt,0.9236
+Q2,women black round neck tshirt,Our score,15,TSHFHBQNQZMJEUJE,Color Block Women Round Neck Black T-Shirt,0.9227
+Q2,women black round neck tshirt,Our score,16,TSHFYFZRJHBV79DP,Printed Women Round Neck Black T-Shirt,0.9216
+Q2,women black round neck tshirt,Our score,17,TSHFYUQYXW4BY9GR,"Striped Women Round Neck Black, White T-Shirt",0.9206
+Q2,women black round neck tshirt,Our score,18,TSHFWBYE2XCEQ9BU,Solid Women Round Neck Black T-Shirt,0.9186
+Q2,women black round neck tshirt,Our score,19,TSHFZWJMK4HG7R4X,Printed Women Round Neck Black T-Shirt,0.9186
+Q2,women black round neck tshirt,Our score,20,TSHFUMN8QBZUFHDG,Solid Women Round Neck Black T-Shirt,0.918
+Q2,women black round neck tshirt,word2vec,1,TSHFYUQYXW4BY9GR,"Striped Women Round Neck Black, White T-Shirt",0.9692
+Q2,women black round neck tshirt,word2vec,2,TSHFW4S4JVEZWDAM,Superhero Women Round Neck Black T-Shirt,0.9652
+Q2,women black round neck tshirt,word2vec,3,TSHFWF57CTFWRGFZ,Solid Women Round Neck Black T-Shirt,0.9637
+Q2,women black round neck tshirt,word2vec,4,TSHFZWJMK4HG7R4X,Printed Women Round Neck Black T-Shirt,0.9634
+Q2,women black round neck tshirt,word2vec,5,TSHFWDYSG75JG587,Printed Women Round Neck Black T-Shirt,0.9626
+Q2,women black round neck tshirt,word2vec,6,TSHFVTWHMCHZTHNC,Typography Women Round Neck Black T-Shirt,0.9623
+Q2,women black round neck tshirt,word2vec,7,TSHFDHGJQNM39YYN,Color Block Women Round Neck Black T-Shirt,0.9619
+Q2,women black round neck tshirt,word2vec,8,TSHFYYXDDGGGGKKZ,Printed Women Round Neck Black T-Shirt,0.9614
+Q2,women black round neck tshirt,word2vec,9,TSHFYFZRJHBV79DP,Printed Women Round Neck Black T-Shirt,0.9614
+Q2,women black round neck tshirt,word2vec,10,TSHFZZR7ZKRHDHG6,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,11,TSHFZKEZHHPTN7MS,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,12,TSHFZKDNHGPDWBYV,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,13,TSHFZHB4QZXQRQBY,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,14,TSHFZHAZWCYBAG4Z,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,15,TSHFZFE6GQWJHZYW,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,16,TSHFYWUAEXFDTNKM,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,17,TSHFYWU3U8VHHRTE,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,18,TSHFYH9EDETFDBH8,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,19,TSHFYGJ74QZA6AHJ,Printed Women Round Neck Black T-Shirt,0.9611
+Q2,women black round neck tshirt,word2vec,20,TSHFYEFXRBHPVHJU,Printed Women Round Neck Black T-Shirt,0.9611
+Q3,women cotton kurta,TF-IDF,1,KTAFD2U8ZGHHHNYF,Women Self Design Cotton Blend Straight Kurta  (Black),0.6746
+Q3,women cotton kurta,TF-IDF,2,KTAFD2U8FHZRECCF,Women Self Design Cotton Blend Straight Kurta  (Black),0.6746
+Q3,women cotton kurta,TF-IDF,3,ETHF2557ZHWRYHPT,Women Kurta and Pyjama Set Cotton Blend,0.6694
+Q3,women cotton kurta,TF-IDF,4,ETHF25572QHXAGEQ,Women Kurta and Pyjama Set Cotton Blend,0.6694
+Q3,women cotton kurta,TF-IDF,5,ETHF2557CGF4CUMW,Women Kurta and Pyjama Set Cotton Blend,0.6643
+Q3,women cotton kurta,TF-IDF,6,ETHF2557EGMJTGFT,Women Kurta and Pyjama Set Cotton Blend,0.662
+Q3,women cotton kurta,TF-IDF,7,ETHF2557SGSWZEVH,Women Kurta and Pyjama Set Cotton Blend,0.6587
+Q3,women cotton kurta,TF-IDF,8,KTAFD2UBHHZNSX2B,Women Embroidered Cotton Blend Straight Kurta  (Blue),0.6481
+Q3,women cotton kurta,TF-IDF,9,KTAFZCZNAKKMZVRW,Women Striped Cotton Blend Straight Kurta  (Blue),0.6395
+Q3,women cotton kurta,TF-IDF,10,KTAFD2UBNRWRAQJW,Women Embroidered Cotton Blend Straight Kurta  (Red),0.6375
+Q3,women cotton kurta,TF-IDF,11,KTAFD2UBPY9HHSY6,Women Embroidered Cotton Blend Straight Kurta  (Maroon),0.6296
+Q3,women cotton kurta,TF-IDF,12,KTAFAJFFHXVJHUMU,Women Solid Cotton Blend Straight Kurta  (Green),0.6275
+Q3,women cotton kurta,TF-IDF,13,KTAFAJFFZYZTVNRA,Women Solid Cotton Blend Straight Kurta  (White),0.6256
+Q3,women cotton kurta,TF-IDF,14,KTAFCVTAWYHNGXGB,Women Striped Cotton Blend Straight Kurta  (Green),0.6191
+Q3,women cotton kurta,TF-IDF,15,KTAFEBYZ7R8PD2S8,Women Solid Cotton Blend Straight Kurta  (Black),0.6156
+Q3,women cotton kurta,TF-IDF,16,KTAF8FJVVYE2EDWN,Women Solid Cotton Blend Straight Kurta  (Yellow),0.6115
+Q3,women cotton kurta,TF-IDF,17,KTAFD3E4DTKJCRJD,Women Striped Cotton Blend Straight Kurta  (Pink),0.6089
+Q3,women cotton kurta,TF-IDF,18,KTAFCVUV9XKQGHV8,Women Solid Cotton Blend Straight Kurta  (Yellow),0.5994
+Q3,women cotton kurta,TF-IDF,19,KTAF85TUHDNZCU3P,Women Solid Cotton Blend Straight Kurta  (Purple),0.5931
+Q3,women cotton kurta,TF-IDF,20,KTAFZCZNGN8PZFHR,Women Striped Cotton Blend Straight Kurta  (Yellow),0.5919
+Q3,women cotton kurta,BM25,1,KTAFZPA5GRMYWAJ9,Women Striped Cotton Blend Straight Kurta  (Yellow),7.3972
+Q3,women cotton kurta,BM25,2,KTAF85TUHDNZCU3P,Women Solid Cotton Blend Straight Kurta  (Purple),7.342
+Q3,women cotton kurta,BM25,3,ETHFPDUMKQQT4WHA,Women Kurta and Pyjama Set Pure Cotton,7.3079
+Q3,women cotton kurta,BM25,4,KTAFZPMDTGFHZM7F,"Women Self Design Cotton Linen Blend, Pure Cotton Straight Kurta  (Blue)",7.2826
+Q3,women cotton kurta,BM25,5,KTAF8FKVGGDFBHAE,Women Solid Cotton Blend Pathani Kurta  (Pink),7.2671
+Q3,women cotton kurta,BM25,6,KTAF8FJCZVQ7QHH9,Women Solid Cotton Blend Pathani Kurta  (Black),7.2671
+Q3,women cotton kurta,BM25,7,KTAFZJX6ACH2QQ2S,"Women Self Design Cotton Linen Blend, Cotton Blend Straight Kurta  (Pink)",7.2606
+Q3,women cotton kurta,BM25,8,KTAFX3FUUA8YE5RK,Women Solid Pure Cotton Straight Kurta  (Maroon),7.2507
+Q3,women cotton kurta,BM25,9,KTAFX3FUTMB5HYXB,Women Solid Pure Cotton Straight Kurta  (Beige),7.2507
+Q3,women cotton kurta,BM25,10,KTAF8FJVVYE2EDWN,Women Solid Cotton Blend Straight Kurta  (Yellow),7.2486
+Q3,women cotton kurta,BM25,11,ETHFVVZRZYBXZB7A,Women Kurta and Churidar Set Cotton Blend,7.2439
+Q3,women cotton kurta,BM25,12,ETHFVVZRBSXSEU7A,Women Kurta and Churidar Set Cotton Blend,7.2439
+Q3,women cotton kurta,BM25,13,ETHFUYQWAKHCPDHV,Women Kurta and Churidar Set Cotton Blend,7.2439
+Q3,women cotton kurta,BM25,14,ETHFYY5KY9ZMEZKX,Women Kurta and Pyjama Set Pure Cotton,7.2399
+Q3,women cotton kurta,BM25,15,ETHFYY5JJ2R3ZHXH,Women Kurta and Pyjama Set Pure Cotton,7.2399
+Q3,women cotton kurta,BM25,16,ETHFYY5J95VR3QH4,Women Kurta and Pyjama Set Pure Cotton,7.2399
+Q3,women cotton kurta,BM25,17,KTAFWKJYFQBAAAQC,Women Polka Print Cotton Blend A-line Kurta  (Green),7.2322
+Q3,women cotton kurta,BM25,18,KTAFX3FUZPHAHKAT,Women Solid Pure Cotton Straight Kurta  (Green),7.223
+Q3,women cotton kurta,BM25,19,KTAFX3FUGF7GHPGX,Women Solid Pure Cotton Straight Kurta  (Pink),7.223
+Q3,women cotton kurta,BM25,20,KTAFZ8JECS48J3AG,Women Solid Cotton Blend Straight Kurta  (Beige),7.2176
+Q3,women cotton kurta,Our score,1,KTAFZFX7MGG3ZTYP,Women Solid Cotton Blend Straight Kurta  (Red),0.9653
+Q3,women cotton kurta,Our score,2,KTAFZFX7HTMGQCG6,Women Solid Cotton Blend Straight Kurta  (Black),0.9653
+Q3,women cotton kurta,Our score,3,KTAFZFX7Y5UJGF8Y,Women Solid Cotton Blend Straight Kurta  (Light Blue),0.9595
+Q3,women cotton kurta,Our score,4,KTAFZPA5GRMYWAJ9,Women Striped Cotton Blend Straight Kurta  (Yellow),0.9588
+Q3,women cotton kurta,Our score,5,ETHFSRVEUG9Q4HTE,Women Kurta and Pyjama Set Cotton Blend,0.956
+Q3,women cotton kurta,Our score,6,KTAFWKJYFQBAAAQC,Women Polka Print Cotton Blend A-line Kurta  (Green),0.9548
+Q3,women cotton kurta,Our score,7,KTAFWKJYBGSFZHHR,Women Polka Print Cotton Blend A-line Kurta  (Light Blue),0.9513
+Q3,women cotton kurta,Our score,8,KTAF85TUHDNZCU3P,Women Solid Cotton Blend Straight Kurta  (Purple),0.9483
+Q3,women cotton kurta,Our score,9,KTAFZPMDTGFHZM7F,"Women Self Design Cotton Linen Blend, Pure Cotton Straight Kurta  (Blue)",0.945
+Q3,women cotton kurta,Our score,10,KTAFWG3KZYVZVGQH,Women Solid Pure Cotton Straight Kurta  (Pink),0.9449
+Q3,women cotton kurta,Our score,11,KTAFWG3KPKEGYRHG,Women Solid Pure Cotton Straight Kurta  (Orange),0.9449
+Q3,women cotton kurta,Our score,12,KTAFWG3KMZYPJ7NJ,Women Solid Pure Cotton Straight Kurta  (Green),0.9449
+Q3,women cotton kurta,Our score,13,KTAFWG3KHPEVYFRG,Women Solid Pure Cotton Straight Kurta  (Maroon),0.9449
+Q3,women cotton kurta,Our score,14,KTAF8FJCZVQ7QHH9,Women Solid Cotton Blend Pathani Kurta  (Black),0.9407
+Q3,women cotton kurta,Our score,15,KTAFAJFFZYZTVNRA,Women Solid Cotton Blend Straight Kurta  (White),0.9384
+Q3,women cotton kurta,Our score,16,ETHF25572QHXAGEQ,Women Kurta and Pyjama Set Cotton Blend,0.9379
+Q3,women cotton kurta,Our score,17,KTAFZTBNTJSU5KVN,Women Solid Pure Cotton Straight Kurta  (Orange),0.9375
+Q3,women cotton kurta,Our score,18,ETHF2557SGSWZEVH,Women Kurta and Pyjama Set Cotton Blend,0.9369
+Q3,women cotton kurta,Our score,19,KTAFZ9KFEAFVMWFN,Women Polka Print Cotton Blend A-line Kurta  (White),0.9366
+Q3,women cotton kurta,Our score,20,KTAFH7NBG8PEX5GP,"Women Solid Cotton Blend Straight Kurta  (Maroon, Yellow)",0.9345
+Q3,women cotton kurta,word2vec,1,KTAFHRQGZUAMYB62,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,2,KTAFHRQGVTRHGYB7,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,3,KTAFHRQGKGEVE4KQ,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,4,KTAFHRQGGMVF29YQ,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,5,KTAFHRQGCB3BFPBU,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,6,KTAFHRQG6SHX9Q4H,Women Solid Cotton Blend Straight Kurta  (Purple),0.8886
+Q3,women cotton kurta,word2vec,7,KTAFWKJYFQBAAAQC,Women Polka Print Cotton Blend A-line Kurta  (Green),0.8861
+Q3,women cotton kurta,word2vec,8,KTAFZ8JECS48J3AG,Women Solid Cotton Blend Straight Kurta  (Beige),0.8814
+Q3,women cotton kurta,word2vec,9,KTAFWKJYBGSFZHHR,Women Polka Print Cotton Blend A-line Kurta  (Light Blue),0.8803
+Q3,women cotton kurta,word2vec,10,KTAFZ8JENRH668GH,Women Solid Cotton Blend Straight Kurta  (Blue),0.8802
+Q3,women cotton kurta,word2vec,11,KTAFZ8JEBG2NZBPA,Women Solid Cotton Blend Straight Kurta  (Yellow),0.876
+Q3,women cotton kurta,word2vec,12,KTAF85TUHDNZCU3P,Women Solid Cotton Blend Straight Kurta  (Purple),0.8711
+Q3,women cotton kurta,word2vec,13,KTAFZ8JETTV87AZD,Women Solid Cotton Blend Straight Kurta  (Light Green),0.8686
+Q3,women cotton kurta,word2vec,14,KTAFAJFFZYZTVNRA,Women Solid Cotton Blend Straight Kurta  (White),0.8618
+Q3,women cotton kurta,word2vec,15,KTAFCVTAWYHNGXGB,Women Striped Cotton Blend Straight Kurta  (Green),0.8601
+Q3,women cotton kurta,word2vec,16,KTAFEBYZ7R8PD2S8,Women Solid Cotton Blend Straight Kurta  (Black),0.8598
+Q3,women cotton kurta,word2vec,17,KTAFZ9KFEAFVMWFN,Women Polka Print Cotton Blend A-line Kurta  (White),0.8568
+Q3,women cotton kurta,word2vec,18,KTAFZPMDTGFHZM7F,"Women Self Design Cotton Linen Blend, Pure Cotton Straight Kurta  (Blue)",0.8563
+Q3,women cotton kurta,word2vec,19,KTAF8FJVVYE2EDWN,Women Solid Cotton Blend Straight Kurta  (Yellow),0.8561
+Q3,women cotton kurta,word2vec,20,ETHFFNRGNKGFZEXD,Women Kurta and Churidar Set Cotton Blend,0.8561
+Q4,women blue denim jacket,TF-IDF,1,JCKFSHEZTYYPEMTJ,Full Sleeve Solid Women Denim Jacket,0.756
+Q4,women blue denim jacket,TF-IDF,2,JCKFZ33GHPEXHFUZ,Full Sleeve Solid Women Jacket,0.6785
+Q4,women blue denim jacket,TF-IDF,3,JCKFWC5YGQENYT6B,Full Sleeve Solid Women Denim Jacket,0.6669
+Q4,women blue denim jacket,TF-IDF,4,JCKF7KY3NQUGDHE2,Full Sleeve Solid Women Denim Casual Jacket,0.648
+Q4,women blue denim jacket,TF-IDF,5,JCKFYHVRWMSWQJ2J,Full Sleeve Solid Women Jacket,0.6479
+Q4,women blue denim jacket,TF-IDF,6,JCKFSJZVVFNUYTZW,Full Sleeve Self Design Women Jacket,0.6449
+Q4,women blue denim jacket,TF-IDF,7,JCKFXNVMGBYGXKHN,Full Sleeve Solid Women Denim Jacket,0.6353
+Q4,women blue denim jacket,TF-IDF,8,JCKFVEUDNF3J7CWV,Full Sleeve Solid Women Jacket,0.6186
+Q4,women blue denim jacket,TF-IDF,9,JCKFVEUDBT4KKSXR,Full Sleeve Solid Women Jacket,0.6124
+Q4,women blue denim jacket,TF-IDF,10,JCKFVDPXFVQBGME7,Full Sleeve Solid Women Denim Jacket,0.5757
+Q4,women blue denim jacket,TF-IDF,11,JCKFMHS8ANSPXK72,Full Sleeve Printed Women Jacket,0.5467
+Q4,women blue denim jacket,TF-IDF,12,JCKFWQE5VX2YHF9J,Full Sleeve Animal Print Women Jacket,0.4735
+Q4,women blue denim jacket,TF-IDF,13,JCKFV7V7ZQ3PUSFF,Full Sleeve Washed Women Denim Riding Jacket,0.4667
+Q4,women blue denim jacket,TF-IDF,14,SHTFRVPAV33BCXEZ,Women Slim Fit Checkered Casual Shirt,0.1876
+Q4,women blue denim jacket,TF-IDF,15,TSHFZP3Y3MEVFTWJ,Solid Women Polo Neck Blue T-Shirt,0.1777
+Q4,women blue denim jacket,TF-IDF,16,TSHFPHPHR4QCCHGM,"Solid Women Henley Neck Dark Blue, Black T-Shirt  (Pack of 3)",0.1748
+Q4,women blue denim jacket,TF-IDF,17,TSHFPHPHADJRNGSZ,"Solid Women Henley Neck Dark Blue, Green T-Shirt  (Pack of 3)",0.1725
+Q4,women blue denim jacket,TF-IDF,18,TSHFPHPHMFZHKSKH,"Solid Women Henley Neck Dark Blue, Red T-Shirt  (Pack of 3)",0.1721
+Q4,women blue denim jacket,TF-IDF,19,TSHFGYGHHBF6AVWE,"Color Block Women Round Neck Blue, White, Red T-Shirt",0.1031
+Q4,women blue denim jacket,TF-IDF,20,TSHFGG5SHU3GER2F,"Color Block Women Round Neck White, Blue T-Shirt",0.1014
+Q4,women blue denim jacket,BM25,1,JCKFZ33GHPEXHFUZ,Full Sleeve Solid Women Jacket,12.6726
+Q4,women blue denim jacket,BM25,2,JCKFSHEZTYYPEMTJ,Full Sleeve Solid Women Denim Jacket,12.6724
+Q4,women blue denim jacket,BM25,3,JCKFWC5YGQENYT6B,Full Sleeve Solid Women Denim Jacket,12.6355
+Q4,women blue denim jacket,BM25,4,JCKFV7V7ZQ3PUSFF,Full Sleeve Washed Women Denim Riding Jacket,12.429
+Q4,women blue denim jacket,BM25,5,JCKFVEUDNF3J7CWV,Full Sleeve Solid Women Jacket,12.3685
+Q4,women blue denim jacket,BM25,6,JCKFWQE5VX2YHF9J,Full Sleeve Animal Print Women Jacket,12.3437
+Q4,women blue denim jacket,BM25,7,JCKF7KY3NQUGDHE2,Full Sleeve Solid Women Denim Casual Jacket,12.3067
+Q4,women blue denim jacket,BM25,8,JCKFXNVMGBYGXKHN,Full Sleeve Solid Women Denim Jacket,12.3017
+Q4,women blue denim jacket,BM25,9,JCKFVEUDBT4KKSXR,Full Sleeve Solid Women Jacket,12.2949
+Q4,women blue denim jacket,BM25,10,JCKFVDPXFVQBGME7,Full Sleeve Solid Women Denim Jacket,12.2357
+Q4,women blue denim jacket,BM25,11,JCKFMHS8ANSPXK72,Full Sleeve Printed Women Jacket,12.1017
+Q4,women blue denim jacket,BM25,12,JCKFYHVRWMSWQJ2J,Full Sleeve Solid Women Jacket,11.7116
+Q4,women blue denim jacket,BM25,13,JCKFSJZVVFNUYTZW,Full Sleeve Self Design Women Jacket,11.4715
+Q4,women blue denim jacket,BM25,14,TSHFZP3Y3MEVFTWJ,Solid Women Polo Neck Blue T-Shirt,8.2891
+Q4,women blue denim jacket,BM25,15,TSHFPHPHR4QCCHGM,"Solid Women Henley Neck Dark Blue, Black T-Shirt  (Pack of 3)",8.1416
+Q4,women blue denim jacket,BM25,16,TSHFPHPHADJRNGSZ,"Solid Women Henley Neck Dark Blue, Green T-Shirt  (Pack of 3)",8.1416
+Q4,women blue denim jacket,BM25,17,TSHFPHPHMFZHKSKH,"Solid Women Henley Neck Dark Blue, Red T-Shirt  (Pack of 3)",8.0802
+Q4,women blue denim jacket,BM25,18,SHTFRVPAV33BCXEZ,Women Slim Fit Checkered Casual Shirt,8.002
+Q4,women blue denim jacket,BM25,19,VESFKYJPMPAC8M9S,SayItLoud Women Vest,6.3596
+Q4,women blue denim jacket,BM25,20,TSHFGG5UDNX5GWSM,"Printed Women Round Neck White, Blue T-Shirt",5.2651
+Q4,women blue denim jacket,Our score,1,JCKFWC5YGQENYT6B,Full Sleeve Solid Women Denim Jacket,0.8625
+Q4,women blue denim jacket,Our score,2,JCKFV7V7ZQ3PUSFF,Full Sleeve Washed Women Denim Riding Jacket,0.8464
+Q4,women blue denim jacket,Our score,3,JCKFVDPXFVQBGME7,Full Sleeve Solid Women Denim Jacket,0.8355
+Q4,women blue denim jacket,Our score,4,JCKFSHEZTYYPEMTJ,Full Sleeve Solid Women Denim Jacket,0.824
+Q4,women blue denim jacket,Our score,5,JCKFVEUDNF3J7CWV,Full Sleeve Solid Women Jacket,0.7845
+Q4,women blue denim jacket,Our score,6,JCKFVEUDBT4KKSXR,Full Sleeve Solid Women Jacket,0.7816
+Q4,women blue denim jacket,Our score,7,JCKFMHS8ANSPXK72,Full Sleeve Printed Women Jacket,0.779
+Q4,women blue denim jacket,Our score,8,JCKFZ33GHPEXHFUZ,Full Sleeve Solid Women Jacket,0.76
+Q4,women blue denim jacket,Our score,9,JCKFWQE5VX2YHF9J,Full Sleeve Animal Print Women Jacket,0.7588
+Q4,women blue denim jacket,Our score,10,JCKFSJZVVFNUYTZW,Full Sleeve Self Design Women Jacket,0.6854
+Q4,women blue denim jacket,Our score,11,JCKFYHVRWMSWQJ2J,Full Sleeve Solid Women Jacket,0.6746
+Q4,women blue denim jacket,Our score,12,TSHFZP3Y3MEVFTWJ,Solid Women Polo Neck Blue T-Shirt,0.6463
+Q4,women blue denim jacket,Our score,13,TSHFPHPHR4QCCHGM,"Solid Women Henley Neck Dark Blue, Black T-Shirt  (Pack of 3)",0.6162
+Q4,women blue denim jacket,Our score,14,TSHFPHPHADJRNGSZ,"Solid Women Henley Neck Dark Blue, Green T-Shirt  (Pack of 3)",0.6162
+Q4,women blue denim jacket,Our score,15,TSHFPHPHMFZHKSKH,"Solid Women Henley Neck Dark Blue, Red T-Shirt  (Pack of 3)",0.6138
+Q4,women blue denim jacket,Our score,16,TSHFGYGHHBF6AVWE,"Color Block Women Round Neck Blue, White, Red T-Shirt",0.5267
+Q4,women blue denim jacket,Our score,17,TSHFGG5SHU3GER2F,"Color Block Women Round Neck White, Blue T-Shirt",0.514
+Q4,women blue denim jacket,Our score,18,VESFKYJPMPAC8M9S,SayItLoud Women Vest,0.4902
+Q4,women blue denim jacket,Our score,19,TSHFGG5UDNX5GWSM,"Printed Women Round Neck White, Blue T-Shirt",0.4887
+Q4,women blue denim jacket,Our score,20,JCKFXNVMGBYGXKHN,Full Sleeve Solid Women Denim Jacket,0.4303
+Q4,women blue denim jacket,word2vec,1,JCKFWC5YGQENYT6B,Full Sleeve Solid Women Denim Jacket,0.865
+Q4,women blue denim jacket,word2vec,2,JCKF7KY3NQUGDHE2,Full Sleeve Solid Women Denim Casual Jacket,0.8611
+Q4,women blue denim jacket,word2vec,3,JCKFVDPXFVQBGME7,Full Sleeve Solid Women Denim Jacket,0.849
+Q4,women blue denim jacket,word2vec,4,JCKFXNVMGBYGXKHN,Full Sleeve Solid Women Denim Jacket,0.8456
+Q4,women blue denim jacket,word2vec,5,JCKFSHEZTYYPEMTJ,Full Sleeve Solid Women Denim Jacket,0.8358
+Q4,women blue denim jacket,word2vec,6,JCKFZ33GHPEXHFUZ,Full Sleeve Solid Women Jacket,0.8329
+Q4,women blue denim jacket,word2vec,7,JCKFV7V7ZQ3PUSFF,Full Sleeve Washed Women Denim Riding Jacket,0.8306
+Q4,women blue denim jacket,word2vec,8,JCKFVEUDNF3J7CWV,Full Sleeve Solid Women Jacket,0.8277
+Q4,women blue denim jacket,word2vec,9,JCKFVEUDBT4KKSXR,Full Sleeve Solid Women Jacket,0.8217
+Q4,women blue denim jacket,word2vec,10,JCKFWQE5VX2YHF9J,Full Sleeve Animal Print Women Jacket,0.8217
+Q4,women blue denim jacket,word2vec,11,JCKFYHVRWMSWQJ2J,Full Sleeve Solid Women Jacket,0.8026
+Q4,women blue denim jacket,word2vec,12,JCKFSJZVVFNUYTZW,Full Sleeve Self Design Women Jacket,0.7954
+Q4,women blue denim jacket,word2vec,13,JCKFMHS8ANSPXK72,Full Sleeve Printed Women Jacket,0.7698
+Q4,women blue denim jacket,word2vec,14,SHTFRVPAV33BCXEZ,Women Slim Fit Checkered Casual Shirt,0.7426
+Q4,women blue denim jacket,word2vec,15,TSHFZP3Y3MEVFTWJ,Solid Women Polo Neck Blue T-Shirt,0.7092
+Q4,women blue denim jacket,word2vec,16,TSHFPHPHADJRNGSZ,"Solid Women Henley Neck Dark Blue, Green T-Shirt  (Pack of 3)",0.6572
+Q4,women blue denim jacket,word2vec,17,TSHFPHPHR4QCCHGM,"Solid Women Henley Neck Dark Blue, Black T-Shirt  (Pack of 3)",0.6503
+Q4,women blue denim jacket,word2vec,18,TSHFPHPHMFZHKSKH,"Solid Women Henley Neck Dark Blue, Red T-Shirt  (Pack of 3)",0.6407
+Q4,women blue denim jacket,word2vec,19,TSHFGYGHHBF6AVWE,"Color Block Women Round Neck Blue, White, Red T-Shirt",0.5916
+Q4,women blue denim jacket,word2vec,20,TSHFGG5SHU3GER2F,"Color Block Women Round Neck White, Blue T-Shirt",0.5829
+Q5,men running shoes,TF-IDF,1,SHOESS9ZGMH7CURM,Running Shoes For Men  (Multicolor),0.5732
+Q5,men running shoes,TF-IDF,2,SHOESS9ZEZ6TEQUJ,Running Shoes For Men  (Multicolor),0.5732
+Q5,men running shoes,TF-IDF,3,SHOFWFVWRSNK5AZJ,Running Shoes For Women  (Multicolor),0.5593
+Q5,men running shoes,TF-IDF,4,SHOEP5GUQYYFKYSN,Running Shoes For Women  (White),0.5441
+Q5,men running shoes,TF-IDF,5,SHOFVXGR2CZRYY7W,Party Wear For Men  (Red),0.5005
+Q5,men running shoes,TF-IDF,6,SHOFVXGRUGGSKCSU,Party Wear For Men  (Blue),0.5003
+Q5,men running shoes,TF-IDF,7,SHOFG5TXSM7M57MY,Running Shoes For Women  (Grey),0.4962
+Q5,men running shoes,TF-IDF,8,SHOFVXGRFFD8HMBW,Party Wear For Women  (Gold),0.491
+Q5,men running shoes,TF-IDF,9,SOCFVYHYZFJ4FFNG,"Men Solid Low Cut, Peds/Footie/No-Show  (Pack of 6)",0.4908
+Q5,men running shoes,TF-IDF,10,SHOF98H4X8PU3EGW,Running Shoes For Women  (Blue),0.4716
+Q5,men running shoes,TF-IDF,11,SHOFC585JH9RGXWG,Cricket Shoes For Women  (White),0.4709
+Q5,men running shoes,TF-IDF,12,SHOFVXG57QNV399H,Lace Up For Women  (Brown),0.4608
+Q5,men running shoes,TF-IDF,13,SHOFVXG5XR59AFTH,Lace Up For Men  (Black),0.4581
+Q5,men running shoes,TF-IDF,14,SHOFVJX2TP8FRR7P,Lace Up For Men  (Black),0.4571
+Q5,men running shoes,TF-IDF,15,SHOFVXG5EYFF2H9T,Lace Up For Women  (Tan),0.4548
+Q5,men running shoes,TF-IDF,16,SHOFX2G6FHVNAHZN,Loafers For Women  (Black),0.45
+Q5,men running shoes,TF-IDF,17,SHOFVHY8MAYUPTZF,Loafers For Men  (Black),0.4483
+Q5,men running shoes,TF-IDF,18,SHOFUH9JBHVZC5TU,Sneakers For Women  (Red),0.4459
+Q5,men running shoes,TF-IDF,19,SHOFVHY9PKJZH3ND,Loafers For Men  (Brown),0.4455
+Q5,men running shoes,TF-IDF,20,SHOFKH9ZNNNWCHGC,Running Shoes For Men  (Blue),0.4454
+Q5,men running shoes,BM25,1,SHOFC585JH9RGXWG,Cricket Shoes For Women  (White),13.3077
+Q5,men running shoes,BM25,2,SHOESS9ZGMH7CURM,Running Shoes For Men  (Multicolor),13.099
+Q5,men running shoes,BM25,3,SHOESS9ZEZ6TEQUJ,Running Shoes For Men  (Multicolor),13.099
+Q5,men running shoes,BM25,4,SHOFN3EJVGC9VXYT,RS-7200 Running Shoes For Men  (Navy),12.897
+Q5,men running shoes,BM25,5,SHOFN3EJHXHGSGUC,RS-7250 Running Shoes For Men  (Black),12.8107
+Q5,men running shoes,BM25,6,SHOEP5GUQYYFKYSN,Running Shoes For Women  (White),12.797
+Q5,men running shoes,BM25,7,SHOFN3EFNYGBKZT7,"RS-7050 Running Shoes For Men  (Blue, Navy)",12.7258
+Q5,men running shoes,BM25,8,SHOEWQKVSGFGXPQF,Running Shoes For Men  (Blue),12.6762
+Q5,men running shoes,BM25,9,SHOEKNRJGEYJCDQK,"SPRINT Running Shoes For Men  (Blue, Grey)",12.575
+Q5,men running shoes,BM25,10,SHOEKNRJ34UCMAPA,"SPRINT Running Shoes For Men  (Black, Grey)",12.575
+Q5,men running shoes,BM25,11,SHOFN3EJZVGC6GH8,RS-7250 Running Shoes For Women  (Navy),12.4745
+Q5,men running shoes,BM25,12,SHOEYF5UHUUH5ADZ,"Running Shoes For Women  (Blue, Orange)",12.1494
+Q5,men running shoes,BM25,13,SHOFTZFQQYKC8HY6,Running Shoes For Men  (Yellow),11.7986
+Q5,men running shoes,BM25,14,SHOFTZFPNCU4VWHK,Running Shoes For Men  (Black),11.7986
+Q5,men running shoes,BM25,15,SHOFUH9JBHVZC5TU,Sneakers For Women  (Red),11.5561
+Q5,men running shoes,BM25,16,SOCFVYHYZFJ4FFNG,"Men Solid Low Cut, Peds/Footie/No-Show  (Pack of 6)",11.4895
+Q5,men running shoes,BM25,17,SHOF5BDSWHAMZHSU,Running Shoes For Men  (White),11.4844
+Q5,men running shoes,BM25,18,SHOFTZFQQKDWFYE6,Running Shoes For Women  (Orange),11.4303
+Q5,men running shoes,BM25,19,SHOFTZFQP8W9G86F,Running Shoes For Women  (Black),11.4303
+Q5,men running shoes,BM25,20,SHOFUH52V5AVNHMN,Loafers For Men  (Black),10.9079
+Q5,men running shoes,Our score,1,SHOESS9ZEZ6TEQUJ,Running Shoes For Men  (Multicolor),0.9204
+Q5,men running shoes,Our score,2,SHOESS9ZGMH7CURM,Running Shoes For Men  (Multicolor),0.8979
+Q5,men running shoes,Our score,3,SHOFN3EJVGC9VXYT,RS-7200 Running Shoes For Men  (Navy),0.8978
+Q5,men running shoes,Our score,4,SHOFN3EJHXHGSGUC,RS-7250 Running Shoes For Men  (Black),0.8946
+Q5,men running shoes,Our score,5,SHOFTZFQQYKC8HY6,Running Shoes For Men  (Yellow),0.892
+Q5,men running shoes,Our score,6,SHOFN3EFNYGBKZT7,"RS-7050 Running Shoes For Men  (Blue, Navy)",0.8914
+Q5,men running shoes,Our score,7,SHOFTZFPNCU4VWHK,Running Shoes For Men  (Black),0.8905
+Q5,men running shoes,Our score,8,SHOEKNRJGEYJCDQK,"SPRINT Running Shoes For Men  (Blue, Grey)",0.8742
+Q5,men running shoes,Our score,9,SHOEKNRJ34UCMAPA,"SPRINT Running Shoes For Men  (Black, Grey)",0.8742
+Q5,men running shoes,Our score,10,SHOEWQKVSGFGXPQF,Running Shoes For Men  (Blue),0.863
+Q5,men running shoes,Our score,11,SHOF5BDSWHAMZHSU,Running Shoes For Men  (White),0.8522
+Q5,men running shoes,Our score,12,SHOFKH9ZNNNWCHGC,Running Shoes For Men  (Blue),0.8324
+Q5,men running shoes,Our score,13,SHOF3A22BBDQQY8F,"Running Shoes For Men  (Black, Grey)",0.8239
+Q5,men running shoes,Our score,14,SHOF3A22AAGWGGMU,"Running Shoes For Men  (Navy, Orange)",0.816
+Q5,men running shoes,Our score,15,SHOFJ35P5UDK744S,Running Shoes For Men  (Grey),0.8091
+Q5,men running shoes,Our score,16,SHOEP5GUQYYFKYSN,Running Shoes For Women  (White),0.8016
+Q5,men running shoes,Our score,17,SHOF34H3GMHM9VNB,"Running Shoes For Men  (Black, Grey)",0.7876
+Q5,men running shoes,Our score,18,SHOEYF5UH4GPCETN,"Running Shoes For Men  (Green, Blue)",0.7856
+Q5,men running shoes,Our score,19,SHOECNBPVVMRCE8G,"RS-3005 Running Shoes For Men  (Green, Blue)",0.7842
+Q5,men running shoes,Our score,20,SHOFN3EJZVGC6GH8,RS-7250 Running Shoes For Women  (Navy),0.7819
+Q5,men running shoes,word2vec,1,SHOFN3EJVGC9VXYT,RS-7200 Running Shoes For Men  (Navy),0.8686
+Q5,men running shoes,word2vec,2,SHOFC585JH9RGXWG,Cricket Shoes For Women  (White),0.8651
+Q5,men running shoes,word2vec,3,SHOFN3EJZVGC6GH8,RS-7250 Running Shoes For Women  (Navy),0.8556
+Q5,men running shoes,word2vec,4,SHOFN3EJHXHGSGUC,RS-7250 Running Shoes For Men  (Black),0.8543
+Q5,men running shoes,word2vec,5,SHOEP5GUQYYFKYSN,Running Shoes For Women  (White),0.8204
+Q5,men running shoes,word2vec,6,SHOFN3EFNYGBKZT7,"RS-7050 Running Shoes For Men  (Blue, Navy)",0.8186
+Q5,men running shoes,word2vec,7,SHOEWQKVSGFGXPQF,Running Shoes For Men  (Blue),0.8107
+Q5,men running shoes,word2vec,8,SHOESS9ZGMH7CURM,Running Shoes For Men  (Multicolor),0.7857
+Q5,men running shoes,word2vec,9,SHOESS9ZEZ6TEQUJ,Running Shoes For Men  (Multicolor),0.7857
+Q5,men running shoes,word2vec,10,SHOF5BDSWHAMZHSU,Running Shoes For Men  (White),0.7712
+Q5,men running shoes,word2vec,11,SHOEKNRJ34UCMAPA,"SPRINT Running Shoes For Men  (Black, Grey)",0.7579
+Q5,men running shoes,word2vec,12,SHOFUH9JBHVZC5TU,Sneakers For Women  (Red),0.7477
+Q5,men running shoes,word2vec,13,SHOFVXGR2CZRYY7W,Party Wear For Men  (Red),0.7366
+Q5,men running shoes,word2vec,14,SHOFVXGRUGGSKCSU,Party Wear For Men  (Blue),0.733
+Q5,men running shoes,word2vec,15,SHODPFXM9NUHNQXW,Fusion Football Shoes For Women  (Red),0.7313
+Q5,men running shoes,word2vec,16,SHOFVXGRFFD8HMBW,Party Wear For Women  (Gold),0.7307
+Q5,men running shoes,word2vec,17,SHOFVJX2TP8FRR7P,Lace Up For Men  (Black),0.7296
+Q5,men running shoes,word2vec,18,SHOEYF5UHUUH5ADZ,"Running Shoes For Women  (Blue, Orange)",0.7284
+Q5,men running shoes,word2vec,19,SHOFVXG5XR59AFTH,Lace Up For Men  (Black),0.7271
+Q5,men running shoes,word2vec,20,SHOFX2G6FHVNAHZN,Loafers For Women  (Black),0.7235
