@@ -9,23 +9,127 @@
 {% endblock %}
 
 {% block content %}
-
-    <!--
-    Examples of what to show in Dashboard:
-
-    - Ranking of visited documents (from results page)
-    - Visitor's preferred browsers
-    - Visitor's city (from IP)
-    - preferred queries ranking
-    - preferred terms
-    - etc.
-
-    -->
-
     <h3>Dashboard</h3>
-    <iframe src="/plot_number_of_views" width="600" height="400" style="border: none;"></iframe>
+    <p class="small text-muted">Usage of the website since the app started (the data is kept in memory).</p>
 
+    <h5>Key indicators</h5>
+    <div class="row">
+        {% for name, value in data.kpi.items() %}
+            <div class="col-6 col-md-3 mb-3"><div class="kpi"><div class="value">{{ value }}</div><div class="name">{{ name }}</div></div></div>
+        {% endfor %}
+    </div>
+    <p class="small text-muted">Click-through rate = share of queries with at least 1 click. Zero-result queries = share of
+        queries with no result. Mean rank of clicks: a low value means that users find what they want at the top.
+        Dwell time = time on a product page before the user comes back.</p>
 
+    {% if data.charts %}
+    <h5 class="mt-3">Queries</h5>
+    <div class="row">
+        <div class="col-md-6"><div class="chart-box"><p><b>Queries per hour of the day.</b> When people use the search engine.</p><canvas id="queries_by_hour"></canvas></div></div>
+        <div class="col-md-6"><div class="chart-box"><p><b>Queries per day.</b> How the use changes over time.</p><canvas id="queries_by_day"></canvas></div></div>
+        <div class="col-md-6"><div class="chart-box"><p><b>Most frequent query terms</b> (after pre-processing). What users look for.</p><canvas id="top_terms"></canvas></div></div>
+        <div class="col-md-6"><div class="chart-box"><p><b>Query length</b> (number of words). Short queries are often vague.</p><canvas id="query_length"></canvas></div></div>
+    </div>
+    <div class="chart-box">
+        <p><b>Most frequent queries.</b></p>
+        <table class="table table-sm small mb-0">
+            <tr><th>Query</th><th>Times</th></tr>
+            {% for i in range(data.charts.top_queries.labels|length) %}
+                <tr><td>{{ data.charts.top_queries.labels[i] }}</td><td>{{ data.charts.top_queries["values"][i] }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <h5 class="mt-3">Results and clicks</h5>
+    <div class="row">
+        {% if data.charts.clicks_by_rank %}
+        <div class="col-md-6"><div class="chart-box"><p><b>Clicks per result position.</b> Users click more on the first results (position bias), so a good ranking matters.</p><canvas id="clicks_by_rank"></canvas></div></div>
+        <div class="col-md-6"><div class="chart-box"><p><b>Dwell time.</b> A short dwell time can mean that the product was not relevant.</p><canvas id="dwell"></canvas></div></div>
+        {% endif %}
+        <div class="col-md-6"><div class="chart-box"><p><b>Ranking methods.</b> Number of queries and click-through rate (%) of each ranking method.</p><canvas id="methods"></canvas></div></div>
+        <div class="col-md-6"><div class="chart-box"><p><b>Requests per page.</b> Which pages of the website people use.</p><canvas id="requests_by_page"></canvas></div></div>
+    </div>
+    {% if data.tables.top_docs %}
+    <div class="chart-box">
+        <p><b>Most clicked documents.</b> With the mean rank where users found them and the mean dwell time (s).</p>
+        <table class="table table-sm small mb-0">
+            <tr><th>Product</th><th>Clicks</th><th>Mean rank</th><th>Mean dwell (s)</th></tr>
+            {% for doc in data.tables.top_docs %}
+                <tr><td><a href="/doc_details?pid={{ doc.pid }}">{{ doc.title }}</a></td><td>{{ doc.clicks }}</td><td>{{ doc.mean_rank }}</td><td>{{ doc.mean_dwell }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+    {% endif %}
+
+    <h5 class="mt-3">Visitors</h5>
+    <div class="row">
+        <div class="col-md-4"><div class="chart-box"><p><b>Browsers</b> (sessions).</p><canvas id="browser"></canvas></div></div>
+        <div class="col-md-4"><div class="chart-box"><p><b>Operating systems</b> (sessions).</p><canvas id="os"></canvas></div></div>
+        <div class="col-md-4"><div class="chart-box"><p><b>Devices</b> (sessions).</p><canvas id="device"></canvas></div></div>
+        {% if data.charts.country %}
+        <div class="col-md-4"><div class="chart-box"><p><b>Countries</b> (sessions).</p><canvas id="country"></canvas></div></div>
+        {% endif %}
+    </div>
+
+    {% if data.tables.missions %}
+    <div class="chart-box">
+        <p><b>Missions with more than one query.</b> A mission is a sequence of queries with the same goal (queries
+            of the same session that share a term). They show how users change their query.</p>
+        <table class="table table-sm small mb-0">
+            <tr><th>Mission</th><th>Queries</th><th>Sequence</th></tr>
+            {% for m in data.tables.missions %}
+                <tr><td>{{ m.mission_id }}</td><td>{{ m.num_queries }}</td><td>{{ m.queries }}</td></tr>
+            {% endfor %}
+        </table>
+    </div>
+    {% endif %}
+
+    <script>
+        const charts = {{ data.charts | tojson }};
+        const red = "#c8102e";
+        const colors = ["#c8102e", "#2a6fdb", "#2a9d5c", "#e8a33d", "#7b4fd0", "#888888", "#16a3b8", "#d6336c"];
+        Chart.defaults.animation = false;  // the screenshots for the report need the final charts
+
+        function bar(id, chart, horizontal) {
+            if (!chart || !document.getElementById(id)) { return; }
+            new Chart(document.getElementById(id), {
+                type: "bar",
+                data: {labels: chart.labels, datasets: [{data: chart.values, backgroundColor: red}]},
+                options: {indexAxis: horizontal ? "y" : "x", plugins: {legend: {display: false}},
+                          scales: {x: {ticks: {precision: 0}}, y: {ticks: {precision: 0}}}}
+            });
+        }
+        function doughnut(id, chart) {
+            if (!chart || !document.getElementById(id)) { return; }
+            new Chart(document.getElementById(id), {
+                type: "doughnut",
+                data: {labels: chart.labels, datasets: [{data: chart.values, backgroundColor: colors}]},
+                options: {plugins: {legend: {position: "bottom"}}}
+            });
+        }
+
+        bar("queries_by_hour", charts.queries_by_hour);
+        bar("queries_by_day", charts.queries_by_day);
+        bar("top_terms", charts.top_terms, true);
+        bar("query_length", charts.query_length);
+        bar("clicks_by_rank", charts.clicks_by_rank);
+        bar("dwell", charts.dwell);
+        bar("requests_by_page", charts.requests_by_page, true);
+        doughnut("browser", charts.browser);
+        doughnut("os", charts.os);
+        doughnut("device", charts.device);
+        doughnut("country", charts.country);
+        if (charts.methods) {
+            new Chart(document.getElementById("methods"), {
+                type: "bar",
+                data: {labels: charts.methods.labels, datasets: [
+                    {label: "Queries", data: charts.methods.queries, backgroundColor: red},
+                    {label: "Click-through rate (%)", data: charts.methods.ctr, backgroundColor: "#2a6fdb"}]},
+                options: {plugins: {legend: {position: "bottom"}}}
+            });
+        }
+    </script>
+    {% else %}
+        <p>No queries yet. Use the search engine and come back.</p>
+    {% endif %}
 {% endblock %}
-
-

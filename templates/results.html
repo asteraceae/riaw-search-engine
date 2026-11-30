@@ -1,27 +1,69 @@
 {% extends "base.html" %}
 {% block page_title %}{{ page_title }}{% endblock %}
 {% block content %}
-    Found <strong>{{ found_counter }}</strong> results...
-    <hr>
-    {% if rag_response %}
-        <div class="mb-4 p-3" style="border: 1px solid #ccc; border-radius: 5px; background-color: #f9f9f9;">
-            <h5>AI-Generated Summary:</h5>
-            <p>{{ rag_response }}</p>
-        </div>
+    <form method="GET" action="/search" class="d-flex mb-2">
+        <input class="form-control mr-2" name="search-query" type="search" value="{{ query }}" required aria-label="Search">
+        <input type="hidden" name="method" value="{{ options.method }}">
+        <input type="hidden" name="sort" value="{{ options.sort }}">
+        <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <div class="small text-muted">
+        Found <strong>{{ found_counter }}</strong> results in {{ output.time_ms }} ms
+        — ranking: {{ methods[options.method] }} — sort: {{ sort_options[options.sort] }}
+        {% if output.max_price %} — maximum price: {{ "%.0f"|format(output.max_price) }} INR{% endif %}
+        {% if options.in_stock_only %} — only in stock{% endif %}
+        {% if options.min_rating %} — rating ≥ {{ options.min_rating }}{% endif %}
+    </div>
+    {% if output.relaxed %}
+        <div class="alert alert-warning small mt-2 mb-0">No product contains all the words of your query.
+            These products contain {{ output.matched_terms }} of the {{ output.total_terms }} words.</div>
     {% endif %}
     <hr>
+    <div class="mb-4 p-3 summary-box">
+        <h5>AI-generated summary</h5>
+        <div id="rag-summary" class="small">Generating the summary of the results...</div>
+    </div>
+    {% if found_counter == 0 %}
+        <p>No products found. Try fewer or other words.</p>
+    {% endif %}
     {% for item in results_list %}
         <div class="pb-3">
             <div class="doc-title">
-                <a href="{{ item.url }}">{{ item.title }}...
-                </a>
+                <span class="text-muted">{{ item.rank }}.</span>
+                <a href="{{ item.url }}">{{ item.title }}</a>
+                {% if item.out_of_stock %}<span class="badge badge-secondary">Out of stock</span>{% endif %}
             </div>
-            <div class="doc-desc">
-                {{ item.doc_date }} — {{ item.description }}
+            <div class="doc-meta">
+                {% if item.selling_price %}<span class="price">{{ "%.0f"|format(item.selling_price) }} INR</span>{% endif %}
+                {% if item.actual_price and item.discount %}<span class="old-price">{{ "%.0f"|format(item.actual_price) }}</span>
+                    <span class="text-success">{{ "%.0f"|format(item.discount) }}% off</span>{% endif %}
+                — {% if item.average_rating %}★ {{ "%.1f"|format(item.average_rating) }}{% else %}no rating{% endif %}
+                {% if item.brand %}— {{ item.brand }}{% endif %}
+                — {{ item.sub_category }}
             </div>
-
+            <div class="doc-desc small">
+                {% if item.description %}{{ item.description[:250] }}{% if item.description|length > 250 %}...{% endif %}{% else %}<em>No description.</em>{% endif %}
+            </div>
+            <div class="small">
+                <a href="/goto?pid={{ item.pid }}&search_id={{ search_id }}&rank={{ item.rank }}" target="_blank" rel="noopener">See on the original website</a>
+                <span class="text-muted">— score {{ item.ranking }}</span>
+            </div>
         </div>
-
     {% endfor %}
+    {% if num_pages > 1 %}
+        <nav class="mt-3">
+            <ul class="pagination pagination-sm justify-content-center">
+                {% if page > 1 %}<li class="page-item"><a class="page-link" href="/search?search_id={{ search_id }}&page={{ page - 1 }}">Previous</a></li>{% endif %}
+                <li class="page-item disabled"><span class="page-link">Page {{ page }} of {{ num_pages }}</span></li>
+                {% if page < num_pages %}<li class="page-item"><a class="page-link" href="/search?search_id={{ search_id }}&page={{ page + 1 }}">Next</a></li>{% endif %}
+            </ul>
+        </nav>
+    {% endif %}
+    <script>
+        // ask the server for the RAG summary after the page is shown (the LLM can take some seconds)
+        fetch("/api/summary?search_id={{ search_id }}")
+            .then(response => response.json())
+            .then(data => { document.getElementById("rag-summary").textContent = data.summary; })
+            .catch(() => { document.getElementById("rag-summary").textContent = "The summary is not available."; });
+    </script>
 {% endblock %}
-

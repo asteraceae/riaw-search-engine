@@ -1,18 +1,55 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Document Detail - IRWA Search Engine</title>
-</head>
-<body>
-<div><a href="/" >Home</a></div>
-<div><a href="/stats" >Stats</a></div>
-<div><a href="/dashboard" >Dashboard</a></div>
-<h1>Document Detail Page</h1>
-<p>This is a placeholder for document details.</p>
-<p>Here you can display more information about the document.</p>
-<p>For example, you might show the full text of the document, metadata, or other relevant details.</p>
-<p>You can also include links to related documents or resources.</p>
-<p>Feel free to customize this page to fit the needs of your application.</p>
-</body>
-</html>
+{% extends "base.html" %}
+{% block page_title %}{{ page_title }}{% endblock %}
+{% block content %}
+    {% if product is none %}
+        <p>This product does not exist.</p>
+    {% else %}
+        {% if search_id %}<p><a href="/search?search_id={{ search_id }}">← Back to the results</a></p>{% endif %}
+        <h4>{{ product.title }}</h4>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                {% if images %}<img src="{{ images[0] }}" alt="{{ product.title }}" class="img-fluid border">{% endif %}
+            </div>
+            <div class="col-md-8">
+                <p>
+                    {% if product.selling_price %}<span class="price h5">{{ "%.0f"|format(product.selling_price) }} INR</span>{% endif %}
+                    {% if product.actual_price and product.discount %}<span class="old-price">{{ "%.0f"|format(product.actual_price) }} INR</span>
+                        <span class="text-success">{{ "%.0f"|format(product.discount) }}% off</span>{% endif %}
+                </p>
+                <p>{% if product.average_rating %}★ {{ "%.1f"|format(product.average_rating) }} / 5{% else %}No rating{% endif %}
+                    — {% if product.out_of_stock %}<span class="badge badge-secondary">Out of stock</span>{% else %}<span class="badge badge-success">In stock</span>{% endif %}</p>
+                <table class="table table-sm small">
+                    <tr><th>Product id</th><td>{{ pid }}</td></tr>
+                    {% for key, value in extra.items() %}<tr><th>{{ key }}</th><td>{{ value if value else "-" }}</td></tr>{% endfor %}
+                </table>
+                <p><a href="/goto?pid={{ pid }}&search_id={{ search_id or '' }}&rank={{ rank or '' }}" target="_blank" rel="noopener">See the product on the original website</a></p>
+            </div>
+        </div>
+        <h5>Description</h5>
+        <p>{{ product.description if product.description else "No description." }}</p>
+        {% if product.product_details %}
+            <h5>Product details</h5>
+            <table class="table table-sm table-striped small">
+                {% for key, value in product.product_details.items() %}<tr><th>{{ key }}</th><td>{{ value }}</td></tr>{% endfor %}
+            </table>
+        {% endif %}
+        {% if images|length > 1 %}
+            <h5>More images</h5>
+            <div class="d-flex flex-wrap">{% for image in images[1:5] %}<img src="{{ image }}" alt="" height="120" class="mr-2 mb-2 border">{% endfor %}</div>
+        {% endif %}
+        {% if click_id %}
+            <script>
+                // dwell time: send the time spent on this page when the user leaves it
+                const start = Date.now();
+                let sent = false;
+                function sendDwell() {
+                    if (sent) { return; }
+                    sent = true;
+                    const seconds = (Date.now() - start) / 1000;
+                    navigator.sendBeacon("/track/dwell", JSON.stringify({click_id: {{ click_id }}, seconds: seconds}));
+                }
+                window.addEventListener("pagehide", sendDwell);
+            </script>
+        {% endif %}
+    {% endif %}
+{% endblock %}

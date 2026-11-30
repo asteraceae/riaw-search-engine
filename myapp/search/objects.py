@@ -98,11 +98,22 @@ class StatsDocument(BaseModel):
 
 
 class ResultItem(BaseModel):
+    """One result of a search, with the fields that the results page and the RAG need."""
     pid: str
     title: str
     description: Optional[str] = None
-    url: Optional[str] = None
-    ranking: Optional[float] = None
+    url: Optional[str] = None  # link to our document details page (with search_id and rank for the analytics)
+    ranking: Optional[float] = None  # score of the ranking method
+    rank: Optional[int] = None  # position in the results (1 = first)
+    brand: Optional[str] = None
+    sub_category: Optional[str] = None
+    selling_price: Optional[float] = None
+    actual_price: Optional[float] = None
+    discount: Optional[float] = None
+    average_rating: Optional[float] = None
+    out_of_stock: bool = False
+    product_details: Optional[Dict[str, Any]] = None
+    original_url: Optional[str] = None  # link to the product on the original website
 
     def __str__(self) -> str:
         return self.model_dump_json(indent=2)

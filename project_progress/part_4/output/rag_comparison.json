@@ -1,0 +1,138 @@
+[
+  {
+    "query": "men running shoes",
+    "reason": "normal query (Part 2 test query Q5)",
+    "num_results": 76,
+    "relaxed": false,
+    "top3": [
+      [
+        "SHOESS9ZEZ6TEQUJ",
+        "Running Shoes For Men (Multicolor)",
+        1440.0,
+        4.3
+      ],
+      [
+        "SHOESS9ZGMH7CURM",
+        "Running Shoes For Men (Multicolor)",
+        1440.0,
+        3.7
+      ],
+      [
+        "SHOFN3EJVGC9VXYT",
+        "RS-7200 Running Shoes For Men (Navy)",
+        990.0,
+        3.9
+      ]
+    ],
+    "baseline": "- Best Product: SHOFN3EJHXHGSGUC RS-7250 Running Shoes For Men (Black)  \n- Why: This product is a dedicated running shoe model (RS‑7250) rather than a generic multicolor option, suggesting it’s designed for performance. The Black color is classic and versatile, making it suitable for a wide range of running styles and shoe‑lacing preferences.  \n- Alternative: SHOFN3EJZVGC6GH8 RS-7250 Running Shoes For Women (Navy)  (if looking for a slightly different color or fit).",
+    "baseline_invented_pids": [],
+    "baseline_seconds": 0.76,
+    "improved": "Summary: The results list 10 men’s running shoes in various colors and prices.  \nBest product: SHOESS9ZEZ6TEQUJ – Running Shoes For Men (Multicolor) (1440 INR, 4.3/5)  \nWhy: It’s for men, in stock, and has the highest rating among the options.  \nAlternative: SHOFTZFQQYKC8HY6 – Running Shoes For Men (Yellow) – 4.1/5, good value.",
+    "improved_seconds": 0.66
+  },
+  {
+    "query": "women cotton kurta under 500",
+    "reason": "price constraint: the baseline does not see the prices",
+    "num_results": 121,
+    "relaxed": false,
+    "top3": [
+      [
+        "KTAFZFX7MGG3ZTYP",
+        "Women Solid Cotton Blend Straight Kurta (Red)",
+        390.0,
+        5.0
+      ],
+      [
+        "KTAFZFX7HTMGQCG6",
+        "Women Solid Cotton Blend Straight Kurta (Black)",
+        390.0,
+        5.0
+      ],
+      [
+        "KTAFZFX7Y5UJGF8Y",
+        "Women Solid Cotton Blend Straight Kurta (Light Blue)",
+        390.0,
+        5.0
+      ]
+    ],
+    "baseline": "There are no good products that fit the request based on the retrieved results.",
+    "baseline_invented_pids": [],
+    "baseline_seconds": 0.68,
+    "improved": "Summary: The results contain 10 products, mostly cotton blend, but a few pure cotton options under 500 INR.  \nBest product: KTAFZTBNTJSU5KVN - Women Solid Pure Cotton Straight Kurta (Orange) (390 INR, 4.1/5)  \nWhy: It is a women’s pure cotton kurta priced at 390 INR, below the 500 INR limit, and has a solid 4.1/5 rating.  \nAlternative: KTAFZFFPZVKCYV5T - Women Striped Pure Cotton Straight Kurta (Pink) - 495 INR, 4.1/5.",
+    "improved_seconds": 1.35
+  },
+  {
+    "query": "women black round neck tshirt",
+    "reason": "the baseline does not see the rating, the price and the stock",
+    "num_results": 1189,
+    "relaxed": false,
+    "top3": [
+      [
+        "TSHFZYSPWDXQMGEP",
+        "Printed Women Round Neck Black T-Shirt",
+        399.0,
+        5.0
+      ],
+      [
+        "TSHFYQJEGXWBMTYC",
+        "Printed Women Round Neck Black T-Shirt",
+        299.0,
+        4.5
+      ],
+      [
+        "TSHFW34TRTUXVKHD",
+        "Printed Women Round Neck Black T-Shirt",
+        485.0,
+        5.0
+      ]
+    ],
+    "baseline": "- Best Product: TSHFWGWGANGFDEGK Solid Women Round Neck Black T-Shirt  \n- Why: This shirt is a clean, single‑color black t‑shirt with a classic round neck, making it versatile for layering or casual wear. It offers a simple, wardrobe‑essential style that matches the user’s request for a basic black round neck top.  \n- Alternative: TSHFZYSPWDXQMGEP Printed Women Round Neck Black T-Shirt (adds a subtle print if a bit more flair is desired).",
+    "baseline_invented_pids": [],
+    "baseline_seconds": 0.59,
+    "improved": "Summary: The results contain black round‑neck t‑shirts for women in various fabrics and designs.  \nBest product: TSHFZYSPWDXQMGEP – Printed Women Round Neck Black T-Shirt (399 INR, 5.0/5)  \nWhy: It is a women’s black round‑neck t‑shirt, in stock, with the highest rating and the lowest price among top‑rated options.  \nAlternative: TSHFW34TRTUXVKHD – Printed Women Round Neck Black T-Shirt – also 5.0/5, pure cotton, slightly higher price.",
+    "improved_seconds": 1.04
+  },
+  {
+    "query": "women sports bra",
+    "reason": "no product contains all the words (relaxed search)",
+    "num_results": 1201,
+    "relaxed": true,
+    "top3": [
+      [
+        "SHOE7TZFV8KWSFZZ",
+        "Sports Shoes For Women (Blue, Grey)",
+        450.0,
+        4.0
+      ],
+      [
+        "JCKFV2N9WSSPRZWZ",
+        "Full Sleeve Colorblock Women Sports Jacket",
+        1175.0,
+        4.7
+      ],
+      [
+        "SRTFZ3JZHWENGCGH",
+        "Solid Women Black Sports Shorts",
+        1609.0,
+        5.0
+      ]
+    ],
+    "baseline": "There are no good products that fit the request based on the retrieved results.",
+    "baseline_invented_pids": [],
+    "baseline_seconds": 4.61,
+    "improved": "There are no good products that fit the request based on the retrieved results. The results contain sports shoes, sports jackets, and sports shorts for women in various colors and fabrics.",
+    "improved_seconds": 7.8
+  },
+  {
+    "query": "laptop",
+    "reason": "no result at all",
+    "num_results": 0,
+    "relaxed": false,
+    "top3": [],
+    "baseline": "There are no good products that fit the request based on the retrieved results.",
+    "baseline_invented_pids": [],
+    "baseline_seconds": 1.34,
+    "improved": "There are no good products that fit the request based on the retrieved results. The search engine did not find any product for this request.",
+    "improved_seconds": 0.0
+  }
+]

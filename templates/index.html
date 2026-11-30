@@ -3,16 +3,44 @@
 {% block content %}
     <div class="centered">
         <p>&nbsp;</p>
-        <p>&nbsp;</p>
-        <p>&nbsp;</p>
-        <form class="d-flex" method="POST" onSubmit='return validate();' action="/search">
-            <input class="form-control me-2" name="search-query" type="search" placeholder="Search" aria-label="Search"
-                   autofocus="autofocus">
-            <button class="btn btn-primary" type="submit" onclick='this.form.submit();'>Search</button>
-            <input name="upf-irwa-hidden" type="hidden" value="123">
+        <form method="GET" action="/search">
+            <div class="d-flex">
+                <input class="form-control mr-2" name="search-query" type="search" required
+                       placeholder="Search products, e.g. women cotton kurta under 500" aria-label="Search"
+                       autofocus="autofocus">
+                <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+            <details class="text-left mt-3 small">
+                <summary>Search options</summary>
+                <div class="form-row mt-2">
+                    <div class="col-md-6 mb-2">
+                        <label for="method">Ranking method</label>
+                        <select class="form-control form-control-sm" id="method" name="method">
+                            {% for key, name in methods.items() %}<option value="{{ key }}">{{ name }}</option>{% endfor %}
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-2">
+                        <label for="sort">Sort by</label>
+                        <select class="form-control form-control-sm" id="sort" name="sort">
+                            {% for key, name in sort_options.items() %}<option value="{{ key }}">{{ name }}</option>{% endfor %}
+                        </select>
+                    </div>
+                    <div class="col-md-4 mb-2">
+                        <label for="min_rating">Minimum rating</label>
+                        <input class="form-control form-control-sm" id="min_rating" name="min_rating" type="number" min="1" max="5" step="0.5">
+                    </div>
+                    <div class="col-md-4 mb-2">
+                        <label for="max_price">Maximum price (INR)</label>
+                        <input class="form-control form-control-sm" id="max_price" name="max_price" type="number" min="0">
+                    </div>
+                    <div class="col-md-4 mb-2 pt-4">
+                        <input type="checkbox" id="in_stock_only" name="in_stock_only">
+                        <label for="in_stock_only">Only products in stock</label>
+                    </div>
+                </div>
+            </details>
         </form>
-        <p>&nbsp;</p>
-        <p>&nbsp;</p>
-        <p>&nbsp;</p>
+        <p class="small text-muted mt-4">Products that contain all the words of the query are shown first.
+            You can write a price limit in the query, for example "under 500".</p>
     </div>
 {% endblock %}

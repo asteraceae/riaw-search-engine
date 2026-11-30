@@ -60,3 +60,17 @@ input[type=submit]:hover {
     font-size: 0.95em;
     adding-left: 5px;
 }
+
+/* Part 4 */
+.container { max-width: 960px; }
+.doc-title a { font-size: 1.1em; font-weight: 600; }
+.doc-meta { font-size: 0.9em; }
+.price { font-weight: 700; color: #212529; }
+.old-price { text-decoration: line-through; color: #888; }
+.summary-box { border: 1px solid #ccc; border-radius: 5px; background-color: #f9f9f9; }
+#rag-summary { white-space: pre-line; }
+.kpi { border: 1px solid #ddd; border-radius: 6px; padding: 10px; text-align: center; height: 100%; }
+.kpi .value { font-size: 1.5em; font-weight: 700; color: #c8102e; }
+.kpi .name { font-size: 0.8em; color: #666; }
+.chart-box { border: 1px solid #eee; border-radius: 6px; padding: 10px; margin-bottom: 20px; }
+.chart-box p { font-size: 0.85em; color: #555; margin-bottom: 4px; }
